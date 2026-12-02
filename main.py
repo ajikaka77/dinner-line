@@ -1,6 +1,6 @@
 import os
 
-LINE = "We were never arguing about the thermostat — we were arguing about whose mother was right, and the thermostat just happened to be standing between us."
+LINE = "We were never arguing about the thermostat — we were arguing about whose mother was right, and the thermostat just happened to be sitting between us."
 
 
 def main():
